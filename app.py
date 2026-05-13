@@ -4,6 +4,8 @@ import os
 from assistant import get_response, get_safety_tips, get_coping_strategies, get_daily_affirmations
 from questionnaire import QUESTIONNAIRE
 
+import utils.transport
+import utils.session
 # --- Page Settings ---
 st.set_page_config(
     page_title="She Safe – GBV Support",
